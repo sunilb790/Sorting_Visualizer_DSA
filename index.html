@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Sorting Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Advanced Sorting Visualizer</h1>
+        <div class="controls">
+            <button id="generate-btn">Generate New Array</button>
+            
+            <label for="size-slider">Array Size:</label>
+            <input type="range" id="size-slider" min="10" max="100" value="50">
+            
+            <label for="speed-slider">Speed:</label>
+            <input type="range" id="speed-slider" min="10" max="500" value="250">
+            
+            <button id="bubble-btn" class="sort-btn">Bubble Sort</button>
+            <button id="selection-btn" class="sort-btn">Selection Sort</button>
+            <button id="insertion-btn" class="sort-btn">Insertion Sort</button>
+            <button id="merge-btn" class="sort-btn">Merge Sort</button>
+            <button id="quick-btn" class="sort-btn">Quick Sort</button>
+        </div>
+    </header>
+    
+    <main>
+        <div id="array-container"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
